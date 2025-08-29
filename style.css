@@ -1,0 +1,22 @@
+* {
+    margin: 0%;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    /* horizontal center */
+    align-items: center;
+    /* vertical center */
+    background: linear-gradient(45deg, #4facfe, #00f2fe);
+    background-image: url(./Article/img/home.png);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    /* Safari support */
+}
+
+.span>a>img {
+    border-radius: 100px;
+}
